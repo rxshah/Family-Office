@@ -124,3 +124,7 @@ Skills I have shared publicly on GitHub:
 - [socratic-tutor](https://github.com/rxshah/socratic-tutor) — structured Socratic tutoring with a skill map, spaced review, and a final test.
 - [last30days](https://github.com/rxshah/last30days) — what people are saying about a topic in the last 30 days, from X and the web.
 - [grokbot-icon](https://github.com/rxshah/grokbot-icon) — turns a photo or persona into a tiny Grokbot-style avatar. Style credit: @Multi_Serio_Ai.
+- [build-grok-bot-course](https://github.com/rxshah/build-grok-bot-course) — builds a leveled Grok Bot course from the official guides.
+- [fleet-healthcheck](https://github.com/rxshah/fleet-healthcheck) — weekly check of every bot's routines and recent transcripts, with at most 3 actions.
+- [outage-recovery](https://github.com/rxshah/outage-recovery) — finds routines missed in a Grok Bot outage window and recovers what was missed.
+- [security-agents-weekly](https://github.com/rxshah/security-agents-weekly) — launches a read-only weekly cloud agent security audit of a bot fleet's code repo.
