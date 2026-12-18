@@ -57,7 +57,7 @@ An action with no row defaults to hard human approval. See [`templates/permissio
 Agents may act alone on reversible moves. Anything costly or impossible to unwind requires escalation. The rule is mechanical on purpose. "Use good judgment" lets an agent under pressure to stay quiet rationalize an edge case as safe. A clear reversibility test does not.
 
 ### Canonical Shared State > Scattered Memory
-Agents read one shared, version-controlled owner wiki for goals, preferences, and decisions. When the wiki and an agent's memory disagree, the wiki wins. One designated maintainer edits the wiki, so agents cannot drift apart or overwrite each other's facts.
+Agents read one shared, version-controlled owner wiki for goals, preferences, and decisions. When the wiki and an agent's memory disagree, the wiki wins. One designated maintainer edits the wiki, so agents cannot drift apart or overwrite each other's facts. The wiki pattern is based on Andrej Karpathy's [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) gist (credit to him for the approach), implemented via the public [user-wiki](https://github.com/rxshah/user-wiki) skill.
 
 ### Verification & Red-Team Gates
 - A separate read-only security agent reviews irreversible or external actions before they happen. Its review is input, not approval.
