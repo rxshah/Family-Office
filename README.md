@@ -32,13 +32,13 @@ flowchart LR
     PM -. governs .-> A4
 ```
 
-The diagram shows four example roles. A production fleet adds more specialists, each with the same shape.
+The diagram shows four example roles. A production fleet adds more specialists, each with the same shape. Public examples of single-job specialists: [Clippy](https://grok-bot.directory/bots/clippy-2), an inbox bot that unsubscribes you from junk and routes real mail to you or your other bots, and [Homefront](https://grok-bot.directory/bots/homefront), a household shopping assistant that stages carts and handles orders within the buying limits you set.
 
 **Single-job specialization.** Each agent has one job, a written set of non-goals, and clear boundaries. A narrow job is easier to test, easier to audit, and easier to replace.
 
 **Zero-overlap ownership.** Every recurring check has exactly one owner. If two agents could ask the human the same question, only one is allowed to. The human is asked once.
 
-**Chief-of-Staff routing.** Specialists send status, blockers, and decisions to one router. The router batches routine updates into a digest. It surfaces only the exceptions that truly need the human, each with a recommended action, a default, and a deadline.
+**Chief-of-Staff routing.** Specialists send status, blockers, and decisions to one router. The router batches routine updates into a digest. It surfaces only the exceptions that truly need the human, each with a recommended action, a default, and a deadline. Public examples: [dr EggBOT (SmallBiz)](https://grok-bot.directory/bots/dr-eggbot-smallbiz) sets up a chief of staff and builds bots for your workflows, and [Whisper](https://grok-bot.directory/bots/whisper), a WhatsApp first responder, drafts replies for your OK and routes messages to your other bots.
 
 ## 3. Core Governance Patterns
 
@@ -103,7 +103,16 @@ Agents read one shared, version-controlled owner wiki for goals, preferences, an
 
 This repository shares architecture patterns and sanitized templates only. It contains no personal data, no financial systems or account details, no live agent prompts, and no credentials, identifiers, or integration endpoints. All role names and examples are generic.
 
-## 8. Public Skills
+## 8. Public Bot Templates
+
+Bot templates I have shared on the [Grok Bot Directory](https://grok-bot.directory/u/RushabhShah):
+
+- [dr EggBOT (SmallBiz)](https://grok-bot.directory/bots/dr-eggbot-smallbiz) — sets up a chief of staff and your business tools, builds bots for your workflows, and checks and tunes them weekly. Made for gyms, studios, and other small businesses.
+- [Homefront](https://grok-bot.directory/bots/homefront) — a household shopping assistant that compares stores for the lowest landed cost, stages carts, watches prices, and handles orders, returns, and refunds within the buying limits you set.
+- [Clippy](https://grok-bot.directory/bots/clippy-2) — an inbox bot that unsubscribes you from junk, cleans your Gmail and Outlook inboxes, and routes real mail to you or to your other bots.
+- [Whisper](https://grok-bot.directory/bots/whisper) — a WhatsApp first responder that replies to the people you allow, drafts everything else for your OK, and routes messages to your other bots.
+
+## 9. Public Skills
 
 Skills I have shared publicly on GitHub:
 
