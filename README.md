@@ -68,7 +68,7 @@ Agents read one shared, version-controlled owner wiki for goals, preferences, an
 
 **Outcome-first charters.** Every agent starts with one measurable outcome and explicit non-goals. Prompts and tools come after the charter, not before. If the job cannot be stated in one sentence, the job gets split. See [`templates/agent-charter.example.md`](templates/agent-charter.example.md).
 
-**Adversarial interrogation and test design.** Before a new agent or rule change goes live, I stress-test the spec. I ask where it breaks: edge cases, failure modes, and incentive traps such as a target the agent can hit by hiding problems. Each critical workflow gets a verification check, so "done" means confirmed delivery, not "attempted." Much of this interrogation, blast-radius, and verification loop draws on Cursor's [pstack](https://github.com/cursor/plugins/tree/main/pstack) and [continual-learning](https://github.com/cursor/plugins/tree/main/continual-learning) plugins, packaged for non-coding fleets in [RI](https://github.com/rxshah/RI).
+**Adversarial interrogation and test design.** Before a new agent or rule change goes live, I stress-test the spec. I ask where it breaks: edge cases, failure modes, and incentive traps such as a target the agent can hit by hiding problems. Each critical workflow gets a verification check, so "done" means confirmed delivery, not "attempted." Much of this interrogation, blast-radius, and verification loop draws on poteto's [pstack](https://github.com/cursor/plugins/tree/main/pstack) and Cursor's [continual-learning](https://github.com/cursor/plugins/tree/main/continual-learning) plugins, packaged for non-coding fleets in [RI](https://github.com/rxshah/RI).
 
 **Valuing agent time through compute tiering.** Frontier-model reasoning is a scarce resource, not a default.
 
@@ -132,7 +132,7 @@ Skills I have shared publicly on GitHub:
 ## 10. Upstream Credits
 
 - **Andrej Karpathy — [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f):** inspiration for the canonical owner wiki pattern in Section 3 and [user-wiki](https://github.com/rxshah/user-wiki).
-- **Cursor — [pstack](https://github.com/cursor/plugins/tree/main/pstack):** adversarial interrogation, blast-radius, verification, formal checks, and engineering principles used by [RI](https://github.com/rxshah/RI).
+- **poteto — [pstack](https://github.com/cursor/plugins/tree/main/pstack):** adversarial interrogation, blast-radius, verification, formal checks, and engineering principles used by [RI](https://github.com/rxshah/RI).
 - **Cursor — [continual-learning](https://github.com/cursor/plugins/tree/main/continual-learning):** transcript-to-memory distillation workflow referenced by [RI](https://github.com/rxshah/RI).
 - **Matt Van Horn — [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (MIT):** upstream research method adapted in [last30days](https://github.com/rxshah/last30days).
 - **April Zhu — [tinycharts](https://april-zhu.com/tinycharts):** hand-drawn playable diagrams referenced by [RI](https://github.com/rxshah/RI) (not bundled here due to its personal-use license).
